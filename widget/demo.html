@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Widget Test Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 640px; margin: 0 auto; padding: 60px 24px; color: #221e1a; line-height: 1.6;
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    code { background: #ece7de; padding: 1px 6px; border-radius: 3px; font-size: 13px; }
+  </style>
+</head>
+<body>
+
+  <h1>Widget test page</h1>
+  <p>
+    Open the chat bubble in the bottom-right corner and send a message, then
+    open the agent dashboard in another tab to reply to it.
+  </p>
+
+  <script src="widget.js"></script>
+  <script>
+    ChatWidget.init({ apiUrl: 'http://localhost:5000' });
+  </script>
+</body>
+</html>
