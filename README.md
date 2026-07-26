@@ -1,4 +1,4 @@
-# Chat Widget
+# Chat-Widget
 
 Live chat: an embeddable JS widget for visitor-facing sites, an
 agent dashboard to reply from, and a .NET backend tying both together over
