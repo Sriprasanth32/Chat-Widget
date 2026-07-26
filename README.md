@@ -1,6 +1,6 @@
 # Chat Widget
 
-Self-hosted live chat: an embeddable JS widget for visitor-facing sites, an
+Live chat: an embeddable JS widget for visitor-facing sites, an
 agent dashboard to reply from, and a .NET backend tying both together over
 REST + SignalR.
 
