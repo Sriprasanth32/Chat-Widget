@@ -6,13 +6,6 @@ REST + SignalR.
 
 **Stack:** .NET 8 Web API · SignalR · Angular 17 · SQLite · vanilla JS widget
 
-## Structure
-
-```
-backend/ChatApi/   ASP.NET Core API — auth, conversations, SignalR hub
-frontend/          Angular agent dashboard (login, conversation list, chat pane)
-widget/            widget.js — the embeddable script + a local test page
-```
 
 ## Running it
 
